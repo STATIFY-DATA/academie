@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>STATIFY Académie : télécharger l'application</title>
+<meta name="description" content="Application Android des apprenants de STATIFY Académie.">
+<meta property="og:title" content="STATIFY Académie">
+<meta property="og:description" content="Télécharge l'application Android de ta formation.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://statify-data.github.io/academie/monkam.png">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0A2F8F">
+<link rel="icon" href="logo.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Oswald:wght@600&display=swap">
+<style>
+*{box-sizing:border-box;margin:0}
+body{font:400 17px/1.6 Montserrat,system-ui,sans-serif;color:#0B1530;background:#F2F5FB}
+a{color:inherit}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+header{background:#0A2F8F;color:#fff}
+.brand{display:flex;align-items:center;gap:12px;padding:18px 0;font-weight:700}
+.brand img{width:48px;height:48px;border-radius:50%}
+.hero{display:grid;grid-template-columns:1fr;gap:20px;align-items:end}
+.hero>div{padding:18px 0 32px}
+h1,h2{font-synthesis:none;font-family:Oswald,Impact,sans-serif;font-weight:600;text-transform:uppercase;line-height:1.12}
+h1{font-size:clamp(2.1rem,8vw,3.5rem)}
+.hero p{margin:14px 0 26px;color:#E6ECFA;max-width:34em}
+.btn{display:block;text-align:center;background:#F7C51C;color:#061A52;font-weight:700;font-size:1.1rem;text-decoration:none;padding:17px 26px;border-radius:12px}
+.btn:hover{background:#ffd544}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.hero small{display:block;margin-top:12px;color:#E6ECFA;font-size:.9rem}
+.monkam{display:block;width:230px;height:auto;margin:0 auto}
+main.wrap{padding-top:44px;padding-bottom:52px}
+h2{font-size:1.6rem;margin-bottom:20px;color:#0A2F8F}
+ol{list-style:none;padding:0;counter-reset:e}
+ol li{counter-increment:e;position:relative;padding:0 0 22px 56px}
+ol li::before{content:counter(e);position:absolute;left:0;top:0;width:38px;height:38px;border-radius:50%;background:#0A2F8F;color:#fff;font-weight:700;display:grid;place-items:center}
+.note{background:#FEF4D2;border-radius:12px;padding:18px 20px;margin-top:10px}
+.note+.note{background:#E6ECFA;margin-top:14px}
+footer{border-top:1px solid #DCE3F1;padding:22px 0;color:#5E6A85;font-size:.9rem;text-align:center}
+@media(min-width:720px){.hero{grid-template-columns:1fr 300px}.hero>div{padding:34px 0 56px}.btn{display:inline-block}.monkam{width:300px}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="brand"><img src="logo.webp" alt="" width="48" height="48">STATIFY Académie</div>
+  <div class="hero">
+    <div>
+      <h1>Ta formation data, dans ton téléphone</h1>
+      <p>Tes cours, tes exercices et le laboratoire de simulations, dans l'application des apprenants de STATIFY Académie.</p>
+      <a class="btn" href="https://github.com/STATIFY-DATA/academie/releases/latest/download/statify-academie.apk">Télécharger pour Android</a>
+      <small>Environ 144 Mo : utilise le Wi-Fi si tu peux.</small>
+    </div>
+    <img class="monkam" src="monkam.png" alt="Monkam, le mentor de STATIFY Académie, montre un graphique sur une tablette">
+  </div>
+</div></header>
+<main class="wrap">
+  <h2>Installer l'application</h2>
+  <ol>
+    <li><strong>Télécharge le fichier</strong> avec le bouton jaune, puis ouvre-le depuis tes téléchargements.</li>
+    <li><strong>Autorise l'installation</strong> si Android affiche un message sur les « applis inconnues ». C'est normal : l'application n'est pas encore sur le Play Store.</li>
+    <li><strong>Ouvre STATIFY Académie</strong> et crée ton compte avec ton adresse e-mail.</li>
+  </ol>
+  <p class="note"><strong>Version bêta.</strong> Si quelque chose ne marche pas, fais une capture d'écran et envoie-la à ton formateur.</p>
+  <p class="note"><strong>Tu as un iPhone ?</strong> L'application n'existe que sur Android pour le moment. Parles-en à ton formateur.</p>
+</main>
+<footer><div class="wrap">STATIFY Académie, Yaoundé, Cameroun</div></footer>
+</body>
+</html>

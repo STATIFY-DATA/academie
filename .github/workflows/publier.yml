@@ -1,0 +1,24 @@
+# Publie une nouvelle version de l'APK : GitHub le récupère directement chez Expo.
+name: Publier l'APK
+on:
+  workflow_dispatch:
+    inputs:
+      url: { description: "Lien de l'APK donné par Expo", required: true }
+      version: { description: "Version, par exemple 1.0.0-beta.1", required: true }
+permissions:
+  contents: write
+jobs:
+  publier:
+    runs-on: ubuntu-latest
+    env:
+      URL: ${{ inputs.url }}
+      VERSION: ${{ inputs.version }}
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - run: |
+          case "$URL" in https://expo.dev/artifacts/*.apk) ;; *) echo "Lien Expo attendu"; exit 1;; esac
+          curl -sSfL "$URL" -o statify-academie.apk
+          unzip -l statify-academie.apk | grep -q AndroidManifest.xml
+          sha256sum statify-academie.apk
+          gh release create "v$VERSION" statify-academie.apk --title "STATIFY Académie $VERSION" --notes "Version bêta pour Android."
